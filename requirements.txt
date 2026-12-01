@@ -1,0 +1,11 @@
+﻿torch
+torchvision
+numpy
+pandas
+scikit-learn
+matplotlib
+Pillow
+ImageHash
+tqdm
+opencv-python
+onnxruntime

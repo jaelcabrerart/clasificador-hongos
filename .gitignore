@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos y modelos: no se suben
+data/*
+!data/README.md
+!data/descargar.py
+modelos/
+*.pt
+*.onnx
