@@ -9,3 +9,5 @@ ImageHash
 tqdm
 opencv-python
 onnxruntime
+gradio
+ultralytics

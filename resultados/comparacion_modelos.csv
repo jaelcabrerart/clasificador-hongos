@@ -1,0 +1,5 @@
+modelo,params_M,acc,f1_macro,f1_val
+CNN base (40 épocas),1.18,0.58,0.558,0.577
+CNN base (80 épocas),1.18,0.703,0.681,0.726
+YOLOv8n-cls,1.45,0.889,0.876,
+ResNet50,23.53,0.909,0.895,0.917

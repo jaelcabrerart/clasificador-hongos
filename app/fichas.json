@@ -1,0 +1,74 @@
+{
+  "Agaricus": {
+    "nombre": "Agaricus (champiñones)",
+    "color": "Sombrero blanco a café; láminas rosadas que se vuelven café oscuro",
+    "regiones": "Praderas, pastizales y jardines de todo el mundo",
+    "toxicidad": "Incluye el champiñón comercial, pero algunas especies son tóxicas (A. xanthodermus)",
+    "curiosidad": "Agaricus bisporus es el hongo más cultivado del planeta.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Amanita": {
+    "nombre": "Amanita",
+    "color": "Sombrero rojo, amarillo, blanco o verde oliva; anillo y volva (saco) en la base",
+    "regiones": "Bosques de pino y encino en zonas templadas",
+    "toxicidad": "Contiene las especies más mortales (A. phalloides, A. virosa)",
+    "curiosidad": "Amanita muscaria es el hongo rojo con puntos blancos de los cuentos.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Boletus": {
+    "nombre": "Boletus",
+    "color": "Sombrero café, grueso; poros en lugar de láminas; pie robusto",
+    "regiones": "Bosques templados, asociado a pinos, encinos y abedules",
+    "toxicidad": "Hay especies comestibles y otras tóxicas que cambian a azul al cortarse",
+    "curiosidad": "Boletus edulis (porcini) es muy apreciado en la cocina italiana.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Cortinarius": {
+    "nombre": "Cortinarius",
+    "color": "Tonos café, naranja o violeta; velo como telaraña (cortina) en ejemplares jóvenes",
+    "regiones": "Bosques de todo el mundo; es el género de hongos con láminas más grande",
+    "toxicidad": "Algunas especies dañan los riñones y los síntomas tardan días",
+    "curiosidad": "Tiene más de 2,000 especies descritas.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Entoloma": {
+    "nombre": "Entoloma",
+    "color": "Sombrero gris, café o azulado; láminas y esporas rosadas",
+    "regiones": "Pastizales y bosques de zonas templadas",
+    "toxicidad": "Varias especies causan intoxicaciones gastrointestinales fuertes",
+    "curiosidad": "Algunas especies tienen colores azul intenso poco comunes en hongos.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Hygrocybe": {
+    "nombre": "Hygrocybe",
+    "color": "Colores brillantes: rojo, naranja, amarillo o verde; aspecto ceroso",
+    "regiones": "Pastizales antiguos sin fertilizar",
+    "toxicidad": "La mayoría no se considera comestible",
+    "curiosidad": "Se usan como indicadores de pastizales bien conservados.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Lactarius": {
+    "nombre": "Lactarius",
+    "color": "Naranja, café o blanco; suelta un líquido lechoso (látex) al cortarse",
+    "regiones": "Bosques templados, asociado a árboles",
+    "toxicidad": "Algunas especies son picantes o irritantes",
+    "curiosidad": "En México se consume Lactarius indigo, de color azul.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Russula": {
+    "nombre": "Russula",
+    "color": "Sombreros rojos, verdes, morados o amarillos; carne quebradiza como gis",
+    "regiones": "Bosques de todo el mundo",
+    "toxicidad": "Algunas causan malestar gastrointestinal; se confunde fácilmente con Lactarius",
+    "curiosidad": "Se diferencia de Lactarius en que no suelta látex.",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  },
+  "Suillus": {
+    "nombre": "Suillus",
+    "color": "Sombrero café-amarillento y viscoso; poros en lugar de láminas",
+    "regiones": "Siempre asociado a pinos y otras coníferas",
+    "toxicidad": "Varias especies son comestibles, pero pueden causar alergias",
+    "curiosidad": "Ayuda a los pinos a absorber nutrientes del suelo (micorriza).",
+    "aviso": "Nunca consumas un hongo identificado solo con esta aplicación. Consulta a un micólogo experto."
+  }
+}
