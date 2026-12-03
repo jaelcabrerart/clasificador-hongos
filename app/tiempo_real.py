@@ -7,7 +7,16 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 modelo = YOLO(os.path.join(AQUI, 'hongos_yolov8n.onnx'), task='classify')
 fichas = json.load(open(os.path.join(AQUI, 'fichas.json'), encoding='utf-8'))
 
-cam = cv2.VideoCapture(0)
+def abrir_camara():
+    for i in (0, 1, 2):
+        c = cv2.VideoCapture(i)
+        ok, f = c.read()
+        if ok and f.mean() > 10:
+            print('Usando cámara', i)
+            return c
+        c.release()
+    return cv2.VideoCapture(0)
+cam = abrir_camara()
 if not cam.isOpened(): raise SystemExit('No se encontró cámara')
 t_prev = time.time()
 while True:
