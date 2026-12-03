@@ -1,4 +1,4 @@
-import os, json
+﻿import os, json
 import gradio as gr
 import pandas as pd
 from ultralytics import YOLO
@@ -24,9 +24,9 @@ def clasificar(img):
     probs = {r.names[i]: float(p) for i, p in enumerate(r.probs.data.tolist())}
     return probs, ficha_html(r.names[r.probs.top1], float(r.probs.top1conf))
 
-ruta_comp = os.path.join(RAIZ, 'resultados', 'comparacion_modelos.csv')
+ruta_comp = os.path.join(RAIZ, 'eval', 'comparacion_modelos.csv')
 comp = pd.read_csv(ruta_comp) if os.path.exists(ruta_comp) else pd.DataFrame()
-ruta_cm = os.path.join(RAIZ, 'figuras', 'cnn80_matriz_confusion.png')
+ruta_cm = os.path.join(RAIZ, 'docs', 'figuras', 'cnn80_matriz_confusion.png')
 
 with gr.Blocks(theme=gr.themes.Soft(primary_hue='green'), title='Clasificador de hongos') as demo:
     gr.Markdown('# 🍄 Clasificador de géneros de hongos\nYOLOv8n · 9 géneros · F1 macro 0.876 en prueba')
@@ -38,7 +38,7 @@ with gr.Blocks(theme=gr.themes.Soft(primary_hue='green'), title='Clasificador de
                 ficha = gr.HTML()
         gr.Button('Clasificar', variant='primary').click(clasificar, entrada, [salida, ficha])
     with gr.Tab('Comparación de modelos'):
-        gr.Markdown('YOLOv8n empata con ResNet50 en calidad, pero es 16 veces más ligero y 4 veces más rápido.')
+        gr.Markdown('ResNet50 es un poco más preciso (F1 0.895 contra 0.876), pero YOLOv8n es 16 veces más ligero y unas 12 veces más rápido en CPU.')
         gr.Dataframe(comp)
         if os.path.exists(ruta_cm):
             gr.Image(ruta_cm, label='Matriz de confusión · CNN base')
